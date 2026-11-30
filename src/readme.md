@@ -30,3 +30,12 @@ Run the simulation:
 
 ```bash
 cargo run
+
+kinematics_2d/
+├── Cargo.toml
+└── src/
+    ├── main.rs        # Simulation loop, constants, and entry point
+    ├── math2d.rs      # Vec2 and Point2 types + geometry/vector operations
+    ├── particle.rs    # Particle state + semi-implicit Euler stepping + KE
+    └── render.rs      # Fixed-size [[char; GRID_W]; GRID_H] terminal grid renderer
+    
